@@ -20,9 +20,9 @@
     .brand span{color:var(--gold)}
     .navlinks{display:flex;gap:25px;align-items:center;color:#c2cada;font-size:.9rem}
     .navlinks a:hover{color:var(--gold2)}
-    .nav-cta,.button{border:1px solid rgba(217,184,121,.55);padding:9px 19px;border-radius:999px;color:var(--gold2);transition:.25s}
+    .nav-cta,.button{border:1px solid rgba(217,184,121,.55);padding:9px 19px;border-radius:999px;color:var(--gold2);transition:.25s;cursor:pointer;background:transparent;font-family:inherit;font-size:inherit}
     .nav-cta:hover,.button:hover{background:var(--gold);color:#101522;transform:translateY(-2px)}
-    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:7px 12px;font-size:1.2rem}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:7px 12px;font-size:1.2rem;cursor:pointer}
     .hero{min-height:690px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:55px;padding:90px 0 105px}
     .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold2);font-size:.86rem;letter-spacing:.5px;margin-bottom:22px}
     .eyebrow:before{content:"";width:30px;height:1px;background:var(--gold)}
@@ -70,7 +70,9 @@
     .contact-item strong{font-size:.94rem}
     .contact-item a{color:#f0d9a8;transition:color .2s}
     .contact-item a:hover{color:white}
-    .contact-copy{min-width:0}
+    .contact-copy{min-width:0;flex:1}
+    .copy-btn{background:rgba(217,184,121,.12);border:1px solid rgba(217,184,121,.35);color:var(--gold2);border-radius:10px;padding:6px 12px;font-size:.78rem;font-family:'Cairo',sans-serif;cursor:pointer;transition:.2s;white-space:nowrap}
+    .copy-btn:hover{background:var(--gold);color:#101522}
     footer{border-top:1px solid var(--line);padding:28px 0;color:#8f9bb2;font-size:.85rem}
     footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     .ltr{direction:ltr;unicode-bidi:embed;font-family:Inter,sans-serif}
@@ -86,7 +88,7 @@
       <nav>
         <a class="brand" href="#home">noureddine<span>.cv</span></a>
         <div class="navlinks" id="navlinks">
-          <a href="#about">من أنا</a><a href="#interests">اهتماماتي</a><a href="#projects">ما أعمل عليه</a><a href="#contact">تواصل</a>
+          <a href="#about">من أنا</a><a href="#interests">اهتماماتي</a><a href="#lab">التحليل التقني</a><a href="#projects">ما أعمل عليه</a><a href="#contact">تواصل</a>
         </div>
         <a class="nav-cta" href="#contact">لنتواصل</a>
         <button class="menu" id="menu" aria-label="فتح القائمة">☰</button>
@@ -99,15 +101,15 @@
       <div class="reveal">
         <div class="eyebrow">مرحباً بك في مساحتي الرقمية</div>
         <h1>أهلاً، أنا <span>نور الدين.</span></h1>
-        <p>أحب التقنية، وأستمتع بفهم كيف تعمل الأشياء من حولي. أتعلم، أجرّب، أصلح المشكلات، وأحوّل الفضول إلى معرفة ومشاريع صغيرة. هذا الموقع نافذتي للتعريف بنفسي وبالأشياء التي أكتشفها في رحلتي.</p>
+        <p>شغوف بالتقنية، أستمتع بفهم كيف تعمل الأنظمة والتطبيقات من الداخل. أتعلم بالتجربة، أحلّل المشكلات، وأحوّل الفضول إلى مهارات ومشاريع عملية. هذا الموقع مساحتي للتعريف بنفسي وبما أكتشفه في رحلتي التقنية.</p>
         <div class="actions">
           <a class="button primary" href="#about">اكتشف قصتي</a>
-          <a class="button secondary" href="#projects">استكشف اهتماماتي</a>
+          <a class="button secondary" href="#lab">التحليل التقني</a>
         </div>
       </div>
       <div class="hero-card reveal" aria-label="شعار الموقع">
         <span class="orbit one">TECH &amp; CURIOSITY</span>
-        <span class="orbit two">LEARN • BUILD • DISCOVER</span>
+        <span class="orbit two">ANALYZE • BUILD • DISCOVER</span>
         <span class="orbit three">EST. 2026</span>
         <div class="monogram">N.</div>
       </div>
@@ -117,24 +119,24 @@
       <div class="container">
         <div class="section-head reveal">
           <div class="kicker">01 / نبذة عني</div>
-          <h2>فضولي يقودني إلى أشياء جديدة.</h2>
-          <p>أؤمن أن التعلّم لا يتوقف عند مجال واحد؛ أحياناً تبدأ فكرة بسيطة بسؤال، ثم تقود إلى تجربة واكتشاف جديد.</p>
+          <h2>فضولي يقودني إلى ما وراء التفاصيل.</h2>
+          <p>أؤمن أن الفهم الحقيقي للتقنية يبدأ عندما تتساءل كيف يعمل كل جزء خلف الواجهة، وتجرّب بنفسك للوصول إلى الإجابة.</p>
         </div>
         <div class="about-grid">
           <article class="glass reveal">
             <h3>من هو نور الدين؟</h3>
-            <p>شخص يحب استكشاف عالم التكنولوجيا والإنترنت، خصوصاً البرمجة والهواتف والشبكات. أميل إلى التعلّم بالتجربة والبحث عن سبب المشكلة بدلاً من الاكتفاء بحل مؤقت. أفضّل المشاريع العملية التي أستطيع تطويرها خطوة بخطوة.</p>
+            <p>مستكشف في عالم البرمجة والأنظمة والشبكات. أميل إلى الحلول العملية والتعلّم المباشر بالتجربة والاختبار، وأفضّل فهم جذور المشكلة التقنية بدلاً من الاكتفاء بحلول سطحية أو مؤقتة.</p>
           </article>
           <article class="glass reveal">
             <h3>طريقتي في التعلّم</h3>
-            <p>أبدأ بالفضول، ثم أبحث وأجرّب وأقارن النتائج. أحياناً يكون الطريق مليئاً بالمحاولات، لكن فهم السبب وراء نجاح شيء أو فشله هو جزء ممتع من الرحلة.</p>
+            <p>أبدأ بالسؤال والملاحظة، ثم أبحث وأختبر وأقارن النتائج خطوة بخطوة. كل تجربة—سواء نجحت من المحاولة الأولى أو احتاجت إلى تعديل—تضيف فهماً أعمق لبنية الأنظمة.</p>
           </article>
           <article class="glass reveal">
             <div class="quote">«كل اكتشاف صغير يفتح باباً لفكرة أكبر.»</div>
           </article>
           <article class="glass reveal">
             <h3>ما الذي أطمح إليه؟</h3>
-            <p>تطوير مهاراتي في البرمجة، بناء مشاريع مفيدة، فهم الأنظمة والأجهزة بشكل أعمق، وإنشاء مساحة رقمية تجمع أعمالي وتجربتي وما أتعلمه مع الوقت.</p>
+            <p>تعميق خبرتي في البرمجة وتحليل البرمجيات والشبكات، وبناء أدوات ومشاريع عملية مفيدة، وتوثيق تطوّري التقني في مساحة رقمية متجددة.</p>
           </article>
         </div>
       </div>
@@ -144,19 +146,58 @@
       <div class="container">
         <div class="section-head reveal">
           <div class="kicker">02 / اهتماماتي</div>
-          <h2>عوالم أحب استكشافها</h2>
-          <p>هذه مجالات تشغل فضولي حالياً، وبعضها ما زلت أتعلم أساسياته وأطوّر نفسي فيه.</p>
+          <h2>عوالم أستكشفها وأطوّر مهاراتي فيها</h2>
+          <p>مجالات تجمع بين البناء البرمجي، فهم البنية التحتية، والتجربة العملية اليومية.</p>
         </div>
         <div class="cards">
-          <article class="card reveal"><div class="icon">⌘</div><h3>البرمجة</h3><p>أهتم بتعلّم البرمجة وبناء أدوات ومشاريع صغيرة، وخاصة باستخدام Python وتجربة الأفكار عملياً.</p></article>
-          <article class="card reveal"><div class="icon">⌁</div><h3>التقنية والصيانة</h3><p>أحب فهم الأجهزة والهواتف، تتبّع الأعطال، والبحث عن حلول للمشكلات التقنية اليومية.</p></article>
-          <article class="card reveal"><div class="icon">◉</div><h3>الشبكات والإنترنت</h3><p>إعدادات الراوتر، الاتصال، الشبكات المنزلية، وكيفية عمل الخدمات والأنظمة المتصلة بالإنترنت.</p></article>
-          <article class="card reveal"><div class="icon">▣</div><h3>الألعاب</h3><p>الألعاب بالنسبة لي مساحة للتحدي والتجربة، وأهتم خصوصاً بعالم Free Fire وتجربة اللعب وتطوير الأداء.</p></article>
-          <article class="card reveal"><div class="icon">♫</div><h3>الموسيقى</h3><p>أحب الألحان ذات الطابع الهادئ والحنيني، والموسيقى التي تترك انطباعاً وتعيد إلى الذهن أجواء مختلفة.</p></article>
-          <article class="card reveal"><div class="icon">✦</div><h3>الاكتشاف والتعلّم</h3><p>أستمتع بالبحث عن تطبيقات وأدوات وأفكار جديدة، وبفهم التفاصيل التي قد لا ننتبه إليها في الاستخدام اليومي.</p></article>
+          <article class="card reveal"><div class="icon">⌘</div><h3>البرمجة والأتمتة</h3><p>تطوير أدوات وسكربتات عملية بلغة Python، وتجربة حلول برمجية سريعة تخدم المهام اليومية والاختبارات التقنية.</p></article>
+          <article class="card reveal"><div class="icon">⌁</div><h3>التقنية وبيئات الهاتف</h3><p>فهم أنظمة أندرويد والأجهزة بعمق، تشخيص الأعطال، وتطويع أدوات سطر الأوامر والبيئات المحمولة للإنتاجية والتجريب.</p></article>
+          <article class="card reveal"><div class="icon">◉</div><h3>الشبكات والإنترنت</h3><p>إعدادات الراوتر، ربط الشبكات المنزلية، تتبّع مسارات الاتصال، وفهم آلية عمل الخوادم والخدمات المتصلة.</p></article>
+          <article class="card reveal"><div class="icon">▣</div><h3>الألعاب</h3><p>الألعاب بالنسبة لي مساحة للتحدي والتجربة، وأهتم خصوصاً بعالم Free Fire وتجربة اللعب وفهم الجوانب التقنية للأداء.</p></article>
+          <article class="card reveal"><div class="icon">♫</div><h3>الموسيقى</h3><p>أحب الألحان ذات الطابع الهادئ والحنيني، والموسيقى التي تترك انطباعاً وترافق أوقات التركيز والتفكير.</p></article>
+          <article class="card reveal"><div class="icon">✦</div><h3>الاكتشاف المستمر</h3><p>البحث الدائم عن أدوات وتقنيات جديدة، وتفكيك التفاصيل الدقيقة التي تصنع الفارق في عمل التطبيقات.</p></article>
         </div>
         <div class="tags reveal">
-          <span class="tag">Python</span><span class="tag">HTML &amp; CSS</span><span class="tag">Technology</span><span class="tag">Troubleshooting</span><span class="tag">Networking</span><span class="tag">Mobile Tech</span><span class="tag">Gaming</span><span class="tag">Learning by Doing</span>
+          <span class="tag">Python</span><span class="tag">HTML &amp; CSS</span><span class="tag">Android &amp; Termux</span><span class="tag">Troubleshooting</span><span class="tag">Networking</span><span class="tag">Automation</span><span class="tag">Gaming</span><span class="tag">Learning by Doing</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="lab">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="kicker">03 / التحليل التقني والهندسة العكسية</div>
+          <h2>ما وراء الواجهة… فهم أعمق للأنظمة.</h2>
+          <p>شغف خاص بفهم آلية عمل التطبيقات من الداخل، تتبّع مسارات التنفيذ، وتحليل البروتوكولات والبيانات ضمن بيئات التعلّم والاختبار المصرّح به.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="icon">⌘</div><h3>تحليل الملفات الثنائية والذاكرة</h3>
+            <p>تفكيك وفحص بنية المكتبات الأصلية (مثل ملفات Android بصيغة <span class="ltr">.so</span>) باستخدام أدوات مثل IDA Pro لفهم الدوال والاستدعاءات ومسارات التنفيذ.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon">⟡</div><h3>بنية الثنائيات وسلوك الذاكرة</h3>
+            <p>دراسة الفروق بين تعديل الملفات الثنائية على القرص (Binary Patching) وتغيّر القيم أو التعليمات في الذاكرة أثناء التشغيل لفهم سلوك البرامج.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon">▧</div><h3>محركات الألعاب وبيئات Assembly</h3>
+            <p>استكشاف تنظيم المشاريع المبنية بمحركات مثل Unity، والتعرّف على ملفات Assembly والعلاقة بين المكوّنات البرمجية ومنطق التطبيق.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon">⇄</div><h3>تحليل حركة الشبكة والبروكسي</h3>
+            <p>إعداد بيئات بروكسي محلية وفحص الطلبات والاستجابات بين التطبيقات والخوادم عبر أدوات مثل mitmproxy وHttpCanary في نطاقات الاختبار المصرّح بها.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon">⌬</div><h3>بروتوكولات البيانات والتشفير</h3>
+            <p>دراسة كيفية هيكلة البيانات ونقلها عبر الشبكة، والتعامل مع صيغ مثل Protobuf ومفاهيم التشفير مثل AES لفهم حماية الاتصالات.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon">⚙</div><h3>الأتمتة واختبار الواجهات البرمجية</h3>
+            <p>استخدام Termux وPython مع مكتبات مثل httpx وasyncio لبناء أدوات اختبار سريعة وفحص استجابات الخدمات والواجهات البرمجية.</p>
+          </article>
+        </div>
+        <div class="tags reveal">
+          <span class="tag">Reverse Engineering</span><span class="tag">Binary Analysis</span><span class="tag">IDA Pro</span><span class="tag">Memory Concepts</span><span class="tag">Unity &amp; Assembly</span><span class="tag">mitmproxy</span><span class="tag">HttpCanary</span><span class="tag">Protobuf</span><span class="tag">AES</span><span class="tag">Termux</span><span class="tag">httpx</span><span class="tag">asyncio</span>
         </div>
       </div>
     </section>
@@ -164,14 +205,14 @@
     <section id="projects">
       <div class="container">
         <div class="section-head reveal">
-          <div class="kicker">03 / التجارب والمشاريع</div>
-          <h2>أفكار تتحوّل إلى تجارب</h2>
-          <p>مجالات ومشاريع أعمل على تطويرها أو استكشافها. سأضيف هنا روابط الأعمال الفعلية عندما تصبح جاهزة للنشر.</p>
+          <div class="kicker">04 / التجارب والمشاريع</div>
+          <h2>أفكار تتحوّل إلى تجارب عملية</h2>
+          <p>نماذج من المسارات والمشاريع التقنية التي أعمل على تطويرها وتجربتها باستمرار.</p>
         </div>
         <div class="cards">
-          <article class="card project reveal"><div class="label">PYTHON / AUTOMATION</div><h3>بوتات Telegram</h3><p>استكشاف بناء بوتات بسيطة باستخدام Python، وتجربة تشغيلها وإدارة ملفاتها ومكتباتها على بيئات الاستضافة.</p><div class="more">تجارب برمجية قيد التطوير ↗</div></article>
-          <article class="card project reveal"><div class="label">NETWORKING / SETUP</div><h3>الشبكات المنزلية</h3><p>التعرّف على إعدادات أجهزة الراوتر، أوضاع الاتصال، وربط الأجهزة وفهم خيارات الشبكة وحل مشكلاتها.</p><div class="more">تعلّم عملي مستمر ↗</div></article>
-          <article class="card project reveal"><div class="label">WEB / PERSONAL BRAND</div><h3>noureddine.cv</h3><p>هذه الصفحة نفسها بداية مساحة شخصية على الإنترنت، قابلة للتطوير لتضم أعمالي وروابط مشاريعي وملاحظاتي التقنية.</p><div class="more">أنت هنا الآن ↗</div></article>
+          <article class="card project reveal"><div class="label">PYTHON / AUTOMATION</div><h3>بوتات وأدوات Python</h3><p>بناء بوتات Telegram وسكربتات أتمتة بلغة Python، وتجربة تشغيلها وإدارة بيئاتها البرمجية بكفاءة.</p><div class="more">تجارب برمجية مستمرة ↗</div></article>
+          <article class="card project reveal"><div class="label">NETWORKING / SETUP</div><h3>الشبكات المنزلية والراوتر</h3><p>إعداد وتهيئة أجهزة الراوتر، ربط الشبكات الفرعية، وضبط عناوين IP وخيارات الاتصال لحل مشكلات الشبكة.</p><div class="more">تطبيق عملي مباشر ↗</div></article>
+          <article class="card project reveal"><div class="label">WEB / PERSONAL BRAND</div><h3>noureddine.cv</h3><p>مساحتي الرقمية الشخصية لعرض اهتماماتي، مهاراتي التقنية، وتجارب التعلّم والتطوير في مكان واحد.</p><div class="more">أنت هنا الآن ↗</div></article>
         </div>
       </div>
     </section>
@@ -179,7 +220,7 @@
     <section>
       <div class="container">
         <div class="note reveal">
-          <div><div class="kicker">04 / القادم أفضل</div><h2>ما زالت الرحلة في بدايتها.</h2><p>هذا الموقع قابل للتحديث مع كل مهارة جديدة أو مشروع أنجزه. هدفي أن يكون سجلاً بسيطاً ومرتباً للتقدم، لا مجرد صفحة تعريف ثابتة.</p></div>
+          <div><div class="kicker">05 / القادم أفضل</div><h2>الرحلة التقنية مستمرة.</h2><p>أحدّث هذه المساحة باستمرار مع كل مهارة جديدة أكتسبها أو تجربة تقنية أخوضها، لتبقى مرآة حقيقية لتطوّري.</p></div>
           <a class="button primary" href="#contact">ابقَ على تواصل</a>
         </div>
       </div>
@@ -188,9 +229,9 @@
     <section id="contact">
       <div class="container">
         <div class="section-head reveal">
-          <div class="kicker">05 / التواصل</div>
+          <div class="kicker">06 / التواصل</div>
           <h2>لديك فكرة أو ترغب في التواصل؟</h2>
-          <p>يسعدني التواصل حول التقنية والبرمجة والأفكار والمشاريع. أضف هنا وسائل التواصل الحقيقية التي تريد مشاركتها علناً.</p>
+          <p>يسعدني التواصل وتبادل الخبرات حول التقنية، البرمجة، الشبكات، أو أي فكرة مشروع مشتركة.</p>
         </div>
         <div class="contact-grid reveal">
           <div class="contact-item">
@@ -215,7 +256,8 @@
           </div>
           <div class="contact-item">
             <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2.5 14.4 8l6 1-4.3 4.2 1 6-5.1-2.9-5.1 2.9 1-6L3.6 9l6-1z"/></svg></span>
-            <div class="contact-copy"><small>Free Fire ID</small><strong class="ltr">9689814327</strong></div>
+            <div class="contact-copy"><small>Free Fire ID</small><strong class="ltr" id="ff-id">9689814327</strong></div>
+            <button class="copy-btn" type="button" id="copy-ff" aria-label="نسخ معرف Free Fire">نسخ ID</button>
           </div>
         </div>
       </div>
@@ -235,6 +277,16 @@
       entries.forEach(entry => { if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target);} });
     }, {threshold:.12});
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    const copyBtn = document.getElementById('copy-ff');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText('9689814327');
+          copyBtn.textContent = 'تم النسخ ✓';
+          setTimeout(() => { copyBtn.textContent = 'نسخ ID'; }, 1800);
+        } catch (e) {}
+      });
+    }
   </script>
 </body>
-                                                            </html>
+</html>
